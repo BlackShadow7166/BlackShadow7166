@@ -14,7 +14,7 @@
   <!-- Typing headline -->
   <p>
     <a href="https://github.com/BlackShadow7166">
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=800&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+AI-powered+products+end+to+end;Running+them+in+production+on+AWS;Terraform+%7C+ECS+%7C+SQS+%7C+CI%2FCD;Always+learning%2C+always+shipping." alt="Typing SVG" />
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=800&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+AI-powered+products+end+to+end;Angular+%7C+React+%7C+FastAPI+%7C+Node.js;Computer+vision+%7C+RAG+%7C+LLMs;Running+them+in+production+on+AWS;Terraform+%7C+ECS+%7C+SQS+%7C+CI%2FCD;Always+learning%2C+always+shipping." alt="Typing SVG" />
     </a>
   </p>
 
@@ -40,11 +40,35 @@
 
 - Software engineer at **RevolveAI** in Islamabad, Pakistan (UTC+5)
 - I build AI-powered products end to end: Angular and React frontends, Python/FastAPI and Node.js backends, and the AWS infrastructure and CI/CD behind them
-- Open to remote full-time roles in software engineering, cloud and DevOps
+- Open to remote full-time roles in software engineering, full-stack, AI, cloud and DevOps
 
 ---
 
-## ☁️ Cloud & DevOps
+## 🛠️ What I Work On
+
+### 🖥️ Frontend
+
+- **Angular:** modular architecture with reusable components, role-based access (admin/user) and JWT authentication
+- **Dashboards:** interactive charts and tables for events, brand insights and exposure reports; compliance-reporting dashboards with real-time charts for a FinTech/RegTech SaaS
+- **React:** user portal and admin dashboard for an AI document-search app
+- **Also:** TypeScript, Tailwind CSS, Bootstrap, and Flutter for mobile apps
+
+### ⚙️ Backend
+
+- **APIs:** Python/FastAPI and Node.js REST APIs with authentication, role-based access control (RBAC), and MySQL/PostgreSQL schemas
+- **Video processing pipeline:** downloads broadcast footage, extracts frames, runs logo detection and calculates brand-exposure metrics, with results stored in MySQL
+- **Background jobs:** RabbitMQ and Amazon SQS workers for long-running tasks such as audio extraction and transcription
+- **Data modules:** exposure and valuation reports, audience and broadcast data, and a TV guide (EPG) module that collects and translates listings for 80 countries every day and sends a daily status report
+- **FinTech:** SWIFT MT103 → ISO 20022 (MX) converter with strict field-level validation
+
+### 🤖 AI Integration
+
+- **Computer vision:** Roboflow logo detection on every frame. Each detection is stored to calculate how long a sponsor is on screen and what that exposure is worth. Now moving to Roboflow batch processing for whole videos
+- **RAG & LLMs:** AI document search. Users ask questions in plain language and get answers from an LLM that cite their sources, using vector search over document embeddings
+- **Speech-to-text:** Azure Whisper transcription of broadcast audio
+- **Amazon Bedrock:** set up AgentCore runtimes and knowledge bases
+
+### ☁️ Cloud & DevOps
 
 - **Infrastructure as Code:** Terraform across development, QA, UAT and production (Lambda, API Gateway, IAM, SQS, S3, ECR, Cognito), including importing live resources into state
 - **CI/CD:** Bitbucket Pipelines with OIDC and Terraform plan reviews; GitHub Actions deploying the frontend to S3 and CloudFront
